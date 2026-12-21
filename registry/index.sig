@@ -1,0 +1,1 @@
+{"signature_version":1,"algorithm":"ed25519","key_id":"scopeva-registry-78e934e1-3439-403e-8dca-bbc3090afa52","signature":"55ErKouSjYYrpgYU7pe7YTGzjJzqcNC0st3SozUB1Z8z1ebwMm1a6PEsVnK5QkQ8c5E9R5XJm5RJaHiR3ftIBg=="}
