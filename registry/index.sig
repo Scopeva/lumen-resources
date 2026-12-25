@@ -1,1 +1,1 @@
-{"signature_version":1,"algorithm":"ed25519","key_id":"scopeva-registry-78e934e1-3439-403e-8dca-bbc3090afa52","signature":"b7JJaIdUQj0fJZteg9Iv/vG4HPBOLtfU7MIeRnTLIMZMYA3MLnFBZyBTUK1HUYf0SvSQnrMM6tZpFwnKIqGUDA=="}
+{"signature_version":1,"algorithm":"ed25519","key_id":"scopeva-registry-78e934e1-3439-403e-8dca-bbc3090afa52","signature":"TkKQQ/6CQmwVe2/uDfsq2RitwL41jgFDTxqx/CwqEHAaJd7xAqr+XakBrO9A/PT3q6lBwK7XXdsRNW1qi6e0Bw=="}
